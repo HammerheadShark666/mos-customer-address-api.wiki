@@ -10,7 +10,7 @@ The Customer Address Api provides functionality for customer address data.
 
 The endpoints available are:
 
-* Get - **/customer-address/logged-in**, gets the customer address of the logged in user.  
+* Get - **/customer-address/logged-in**, gets the customer addresses of the logged in user.  
 * Get - **/customer-address/{id}**, gets the customer address based on id. 
 * Post - **/customer-address/add**, add a customer  address.  
 * Put - **/customer-address/update**, update a customer  address.  
