@@ -17,7 +17,7 @@ The endpoints available are:
 
 Security is via jwt token.
 
-The Authentication Api is based on .NET 8, uses the MediatR design pattern and runs on a docker container.
+The Customer Address Api is based on .NET 8, uses the MediatR design pattern and runs on a docker container.
 
 The Github repository is integrated with Azure to provide continuous integration and continuous deployment (CI/CD) to an Azure App Service.
 
