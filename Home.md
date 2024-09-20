@@ -23,6 +23,10 @@ The Github repository is integrated with Azure to provide continuous integration
 
 The workflow that carries out the CI/CD also executes a Postman collection of tests on the deployed api.
 
+### Customer Address Database Design
+
+<img src="https://github.com/user-attachments/assets/1e008581-3709-40c8-b639-29009623fc73" width="60%"/>  
+
 ### Code
 
 The code for **mos-customer-address-api** can be found at [code](https://github.com/HammerheadShark666/mos-customer-address-api)
